@@ -1,0 +1,23 @@
+{
+  "skill_name": "skillnet-python",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我想从 SkillNet 上搜索和下载 PDF 相关的 skills，帮我找 5 个并下载到 ./skills 目录",
+      "expected_output": "使用 Python SDK 搜索 5 个 PDF 相关 skills，并批量下载到指定目录",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "怎么用 skillnet 的 Python SDK 搜索 golang 相关的 skills？需要语义搜索模式",
+      "expected_output": "提供使用 client.search() 方法 with mode='vector' 进行语义搜索的代码示例",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "批量下载 SkillNet 搜索结果的前 10 个 skills 到 C:\\my-skills 文件夹",
+      "expected_output": "提供遍历搜索结果并调用 client.download() 批量下载的完整代码",
+      "files": []
+    }
+  ]
+}
